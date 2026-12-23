@@ -3,7 +3,7 @@
 *The following description is written by a human!*
 
 This is the raytracing and post-processing code used to render this illustration of the [Gaia BH21](https://en.wikipedia.org/wiki/Gaia_BH21) white dwarf-black hole binary system,
-the first such ever discovered. The 10-solar-mass black hole has a very small (60 km) Schwarzschild radius, so at their actual 1 AU separation distance, it is impossible to frame
+the first such ever discovered. The 10-solar-mass black hole has a very small (30 km) Schwarzschild radius, so at their actual 1 AU separation distance, it is impossible to frame
 both the white dwarf and the black hole event horizon. Thus I settled on placing the camera near the white dwarf, and trying to illustrate the black hole through its lensing of background stars.
 
 Unlike lensed images of galaxies, individual stars are unresolved, so a star near the caustic would only realistically be seen as two points. To make the render more dramatic,
